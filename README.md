@@ -14,7 +14,7 @@ URLをチョコレート色とミント色のQRコードに変換する、C#製�
 dotnet --list-sdks
 ```
 
-C#のファイルベースアプリとして実行でき、依存パッケージの`QRCoder`（バージョン1.6.0）は実行時に自動で復元されます。[Microsoft Learnのファイルベースアプリ解説](https://learn.microsoft.com/ja-jp/dotnet/core/sdk/file-based-apps)
+C#のファイルベースアプリとして実行でき、依存パッケージの`QRCoder`（バージョン1.10.0）は実行時に自動で復元されます。[Microsoft Learnのファイルベースアプリ解説](https://learn.microsoft.com/ja-jp/dotnet/core/sdk/file-based-apps)
 
 ## 使い方
 
